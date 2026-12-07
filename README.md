@@ -6,15 +6,25 @@
 
 <img src="assets/h-about.svg" alt="About" height="40">
 
-I'm Chase. I'm a computer science major at the University of Houston, graduating next spring, and I'm looking for full-time software engineering roles, mostly backend, platform and ML infrastructure.
+Computer science major at the University of Houston, graduating spring 2027. I build backend services, ML pipelines and small games, and I've done EEG and motion tracking research in two labs.
 
-I like picking systems apart and finding the bugs. My dad is a computer engineer, so I grew up around servers. I also play viola in orchestra, and it keeps ending up in my projects.
+**Looking for:** full-time software engineering roles in backend, platform or ML infrastructure, starting after I graduate.
 
-Portfolio: **[chaseum.github.io](https://chaseum.github.io)**
+[Portfolio](https://chaseum.github.io) · [Email](mailto:chaseloganbeeler@gmail.com) · [All repos](https://github.com/chaseum?tab=repositories)
+
+**What I build**
+
+- **Backend services and APIs.** A FastAPI ML service behind a TypeScript gateway, and a serverless voice gateway.
+- **Databases with access control.** Postgres on Supabase with row-level security.
+- **Computer vision and ML.** Real-time emotion recognition with a CNN, and rep counting from a Raspberry Pi camera.
+- **Security assessments.** Recommendations mapped to CIS and NIST controls.
+- **Real-time 3D in the browser.** Games and interactive pages in three.js.
+
+I also play viola in orchestra.
 
 <img src="assets/h-research.svg" alt="Research" height="40">
 
-I work in two research labs, and between them I've gotten hands-on with EEG and motion tracking on top of my software engineering.
+Two research positions that gave me experience with EEG and motion tracking, on top of software engineering.
 
 - **EEG in chamber music performance.** A research project that uses EEG while musicians play chamber music.
 - **College of Optometry.** Computer vision research for people with amblyopia.
@@ -37,7 +47,3 @@ More on the [portfolio](https://chaseum.github.io), including Playlist Sifter an
 **Most used:** Python, TypeScript, Java, PostgreSQL / Supabase, FastAPI, three.js
 
 **Also:** Swift / SwiftUI, React, Next.js, TensorFlow, OpenCV
-
-<img src="assets/h-contact.svg" alt="Contact" height="40">
-
-[Portfolio](https://chaseum.github.io) · [Email](mailto:chaseloganbeeler@gmail.com) · [All repos](https://github.com/chaseum?tab=repositories)
