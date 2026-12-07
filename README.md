@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://chaseum.github.io"><img src="assets/banner.svg" alt="Chase Beeler. Computer science, class of 2027, backend and ML." width="100%"></a>
+<a href="https://chaseum.github.io"><img src="assets/banner.svg" alt="Chase Beeler. Computer science at the University of Houston, class of 2027." width="100%"></a>
 
 </div>
 
 <img src="assets/h-about.svg" alt="About" height="40">
 
-I'm Chase. I graduate next spring with a computer science degree and I'm looking for full-time software engineering roles, mostly backend, platform and ML infrastructure.
+I'm Chase. I'm a computer science major at the University of Houston, graduating next spring, and I'm looking for full-time software engineering roles, mostly backend, platform and ML infrastructure.
 
 I like picking systems apart and finding the bugs. My dad is a computer engineer, so I grew up around servers. I also play viola in orchestra, and it keeps ending up in my projects.
 
